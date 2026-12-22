@@ -1,0 +1,1852 @@
+[
+  {
+    "timestamp": "2026-12-21T06:07:02.035445Z",
+    "log_id": "LOG1000",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2000",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 98
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:14:02.035445Z",
+    "log_id": "LOG1001",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE2001",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200,
+      "latency_ms": 94
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:53:02.035445Z",
+    "log_id": "LOG1002",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "AUTH_403",
+    "message": "Access denied: insufficient role permissions",
+    "trace_id": "TRACE2002",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/admin/settings",
+      "status_code": 403
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:03:02.035445Z",
+    "log_id": "LOG1003",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2003",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 23
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:28:02.035445Z",
+    "log_id": "LOG1004",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_DECLINED",
+    "message": "Payment processing failure: card declined by gateway",
+    "trace_id": "TRACE2004",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 402
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:58:02.035445Z",
+    "log_id": "LOG1005",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE2005",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200,
+      "latency_ms": 123
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:13:02.035445Z",
+    "log_id": "LOG1006",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2006",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 172
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:59:02.035445Z",
+    "log_id": "LOG1007",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2007",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 119
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:24:02.035445Z",
+    "log_id": "LOG1008",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "VAL_400",
+    "message": "Validation failed: missing required email field",
+    "trace_id": "TRACE2008",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/update",
+      "status_code": 400
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:19:02.035445Z",
+    "log_id": "LOG1009",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_CONN_ERR",
+    "message": "Database connection failed: pool exhausted",
+    "trace_id": "TRACE2009",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/connect",
+      "status_code": 503
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:24:02.035445Z",
+    "log_id": "LOG1010",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2010",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 61
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:13:02.035445Z",
+    "log_id": "LOG1011",
+    "service": "authentication-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2011",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 91
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:10:02.035445Z",
+    "log_id": "LOG1012",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2012",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 112
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:32:02.035445Z",
+    "log_id": "LOG1013",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_CONN_ERR",
+    "message": "Database connection failed: pool exhausted",
+    "trace_id": "TRACE2013",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/connect",
+      "status_code": 503
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:25:02.035445Z",
+    "log_id": "LOG1014",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2014",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 30
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:20:02.035445Z",
+    "log_id": "LOG1015",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_CONN_ERR",
+    "message": "Database connection failed: pool exhausted",
+    "trace_id": "TRACE2015",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/connect",
+      "status_code": 503
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:17:02.035445Z",
+    "log_id": "LOG1016",
+    "service": "order-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2016",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 140
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:37:02.035445Z",
+    "log_id": "LOG1017",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2017",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 73
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:14:02.035445Z",
+    "log_id": "LOG1018",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2018",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 35
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:59:02.035445Z",
+    "log_id": "LOG1019",
+    "service": "payment-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2019",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 16
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:50:02.035445Z",
+    "log_id": "LOG1020",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2020",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 116
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:45:02.035445Z",
+    "log_id": "LOG1021",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2021",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 167
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:03:02.035445Z",
+    "log_id": "LOG1022",
+    "service": "user-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE2022",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200,
+      "latency_ms": 35
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:12:02.035445Z",
+    "log_id": "LOG1023",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2023",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 12
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:33:02.035445Z",
+    "log_id": "LOG1024",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "VAL_400",
+    "message": "Validation failed: missing required email field",
+    "trace_id": "TRACE2024",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/update",
+      "status_code": 400
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:45:02.035445Z",
+    "log_id": "LOG1025",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "API_500",
+    "message": "Internal server error while creating order",
+    "trace_id": "TRACE2025",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:45:02.035445Z",
+    "log_id": "LOG1026",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE2026",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200,
+      "latency_ms": 19
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:24:02.035445Z",
+    "log_id": "LOG1027",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2027",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 24
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:55:02.035445Z",
+    "log_id": "LOG1028",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2028",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 173
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:39:02.035445Z",
+    "log_id": "LOG1029",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2029",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 166
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:15:02.035445Z",
+    "log_id": "LOG1030",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2030",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 93
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:35:02.035445Z",
+    "log_id": "LOG1031",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE2031",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200,
+      "latency_ms": 70
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:32:02.035445Z",
+    "log_id": "LOG1032",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2032",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 25
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:23:02.035445Z",
+    "log_id": "LOG1033",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2033",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 81
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:16:02.035445Z",
+    "log_id": "LOG1034",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE2034",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200,
+      "latency_ms": 123
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:06:02.035445Z",
+    "log_id": "LOG1035",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2035",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 168
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:37:02.035445Z",
+    "log_id": "LOG1036",
+    "service": "notification-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2036",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 138
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:29:02.035445Z",
+    "log_id": "LOG1037",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE2037",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/webhook",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:32:02.035445Z",
+    "log_id": "LOG1038",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2038",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 171
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:09:02.035445Z",
+    "log_id": "LOG1039",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "VAL_400",
+    "message": "Validation failed: missing required email field",
+    "trace_id": "TRACE2039",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/update",
+      "status_code": 400
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:17:02.035445Z",
+    "log_id": "LOG1040",
+    "service": "payment-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2040",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 166
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:34:02.035445Z",
+    "log_id": "LOG1041",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE2041",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/webhook",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:37:02.035445Z",
+    "log_id": "LOG1042",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2042",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 42
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:09:02.035445Z",
+    "log_id": "LOG1043",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "NET_TIMEOUT",
+    "message": "Network error: SMTP gateway timeout",
+    "trace_id": "TRACE2043",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/email",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:58:02.035445Z",
+    "log_id": "LOG1044",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE2044",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:57:02.035445Z",
+    "log_id": "LOG1045",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_DECLINED",
+    "message": "Payment processing failure: card declined by gateway",
+    "trace_id": "TRACE2045",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 402
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:30:02.035445Z",
+    "log_id": "LOG1046",
+    "service": "order-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2046",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 71
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:53:02.035445Z",
+    "log_id": "LOG1047",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2047",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 38
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:42:02.035445Z",
+    "log_id": "LOG1048",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2048",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 19
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:54:02.035445Z",
+    "log_id": "LOG1049",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2049",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 55
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:22:02.035445Z",
+    "log_id": "LOG1050",
+    "service": "user-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE2050",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200,
+      "latency_ms": 117
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:39:02.035445Z",
+    "log_id": "LOG1051",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2051",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 179
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:22:02.035445Z",
+    "log_id": "LOG1052",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_CONN_ERR",
+    "message": "Database connection failed: pool exhausted",
+    "trace_id": "TRACE2052",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/connect",
+      "status_code": 503
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:49:02.035445Z",
+    "log_id": "LOG1053",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "API_500",
+    "message": "Internal server error while creating order",
+    "trace_id": "TRACE2053",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:00:02.035445Z",
+    "log_id": "LOG1054",
+    "service": "notification-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2054",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 116
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:56:02.035445Z",
+    "log_id": "LOG1055",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE2055",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200,
+      "latency_ms": 127
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:15:02.035445Z",
+    "log_id": "LOG1056",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2056",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 70
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:59:02.035445Z",
+    "log_id": "LOG1057",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2057",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 19
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:20:02.035445Z",
+    "log_id": "LOG1058",
+    "service": "notification-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE2058",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200,
+      "latency_ms": 45
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:25:02.035445Z",
+    "log_id": "LOG1059",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2059",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 136
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:55:02.035445Z",
+    "log_id": "LOG1060",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2060",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 100
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:09:02.035445Z",
+    "log_id": "LOG1061",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE2061",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200,
+      "latency_ms": 156
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:26:02.035445Z",
+    "log_id": "LOG1062",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE2062",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/webhook",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T05:43:02.035445Z",
+    "log_id": "LOG1063",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2063",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 85
+    }
+  },
+  {
+    "timestamp": "2026-12-21T08:54:02.035445Z",
+    "log_id": "LOG1064",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE2064",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201,
+      "latency_ms": 133
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:44:02.035445Z",
+    "log_id": "LOG1065",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "WARNING",
+    "error_code": "NET_TIMEOUT",
+    "message": "Network error: SMTP gateway timeout",
+    "trace_id": "TRACE2065",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/notifications/email",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:52:02.035445Z",
+    "log_id": "LOG1066",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE2066",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200,
+      "latency_ms": 95
+    }
+  },
+  {
+    "timestamp": "2026-12-21T07:03:02.035445Z",
+    "log_id": "LOG1067",
+    "service": "authentication-service",
+    "environment": "staging",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE2067",
+    "host": "ec2-instance-02",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200,
+      "latency_ms": 123
+    }
+  },
+  {
+    "timestamp": "2026-12-21T06:11:02.035445Z",
+    "log_id": "LOG1068",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_DECLINED",
+    "message": "Payment processing failure: card declined by gateway",
+    "trace_id": "TRACE2068",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 402
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:09:02.035445Z",
+    "log_id": "LOG1069",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE2069",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:16.035445Z",
+    "log_id": "LOG1070",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-0",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:14.035445Z",
+    "log_id": "LOG1071",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-0",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:53.035445Z",
+    "log_id": "LOG1072",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-0",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:27.035445Z",
+    "log_id": "LOG1073",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-1",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:26.035445Z",
+    "log_id": "LOG1074",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-1",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:26.035445Z",
+    "log_id": "LOG1075",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-1",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:28.035445Z",
+    "log_id": "LOG1076",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-2",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:47.035445Z",
+    "log_id": "LOG1077",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-2",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:26.035445Z",
+    "log_id": "LOG1078",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-2",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:13.035445Z",
+    "log_id": "LOG1079",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-3",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:34.035445Z",
+    "log_id": "LOG1080",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-3",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:43.035445Z",
+    "log_id": "LOG1081",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-3",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:41.035445Z",
+    "log_id": "LOG1082",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-4",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:33.035445Z",
+    "log_id": "LOG1083",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-4",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:30.035445Z",
+    "log_id": "LOG1084",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-4",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:42.035445Z",
+    "log_id": "LOG1085",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-5",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:46.035445Z",
+    "log_id": "LOG1086",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-5",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:29.035445Z",
+    "log_id": "LOG1087",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "DB_TIMEOUT",
+    "message": "Database connection timeout after 5000ms",
+    "trace_id": "TRACE-DB-SPIKE-5",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/pool",
+      "status_code": 504
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:06.035445Z",
+    "log_id": "LOG1088",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-18",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:49.035445Z",
+    "log_id": "LOG1089",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-19",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:40.035445Z",
+    "log_id": "LOG1090",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-20",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:46.035445Z",
+    "log_id": "LOG1091",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-21",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:18.035445Z",
+    "log_id": "LOG1092",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-22",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:29.035445Z",
+    "log_id": "LOG1093",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-23",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:42.035445Z",
+    "log_id": "LOG1094",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "CRITICAL",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-24",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:52.035445Z",
+    "log_id": "LOG1095",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "PAY_500",
+    "message": "Payment processing failure: gateway timeout",
+    "trace_id": "TRACE-PAY-25",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 500
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:57.035445Z",
+    "log_id": "LOG1096",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-26",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:51.035445Z",
+    "log_id": "LOG1097",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-27",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:59.035445Z",
+    "log_id": "LOG1098",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-28",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:55.035445Z",
+    "log_id": "LOG1099",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-29",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:44.035445Z",
+    "log_id": "LOG1100",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-30",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:39.035445Z",
+    "log_id": "LOG1101",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-31",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:05.035445Z",
+    "log_id": "LOG1102",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-32",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:43.035445Z",
+    "log_id": "LOG1103",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-33",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:41.035445Z",
+    "log_id": "LOG1104",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "ERROR",
+    "error_code": "AUTH_401",
+    "message": "Authentication failed: invalid credentials",
+    "trace_id": "TRACE-AUTH-34",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 401
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:12.035445Z",
+    "log_id": "LOG1105",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3035",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:07.035445Z",
+    "log_id": "LOG1106",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE3036",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:11.035445Z",
+    "log_id": "LOG1107",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3037",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:13.035445Z",
+    "log_id": "LOG1108",
+    "service": "payment-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Payment authorized and settled",
+    "trace_id": "TRACE3038",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/payments/charge",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:58.035445Z",
+    "log_id": "LOG1109",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE3039",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:39:59.035445Z",
+    "log_id": "LOG1110",
+    "service": "order-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Order created and queued",
+    "trace_id": "TRACE3040",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/orders",
+      "status_code": 201
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:36.035445Z",
+    "log_id": "LOG1111",
+    "service": "authentication-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User logged in successfully",
+    "trace_id": "TRACE3041",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/login",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:55.035445Z",
+    "log_id": "LOG1112",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3042",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:26.035445Z",
+    "log_id": "LOG1113",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3043",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:50.035445Z",
+    "log_id": "LOG1114",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3044",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:53.035445Z",
+    "log_id": "LOG1115",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE3045",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:37:29.035445Z",
+    "log_id": "LOG1116",
+    "service": "user-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "User profile fetched successfully",
+    "trace_id": "TRACE3046",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/users/profile",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:40:12.035445Z",
+    "log_id": "LOG1117",
+    "service": "notification-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Email notification delivered",
+    "trace_id": "TRACE3047",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/api/notifications/send",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:08.035445Z",
+    "log_id": "LOG1118",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE3048",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200
+    }
+  },
+  {
+    "timestamp": "2026-12-21T09:38:16.035445Z",
+    "log_id": "LOG1119",
+    "service": "database-service",
+    "environment": "production",
+    "severity": "INFO",
+    "error_code": "NONE",
+    "message": "Read query executed in 14ms",
+    "trace_id": "TRACE3049",
+    "host": "ec2-instance-01",
+    "metadata": {
+      "endpoint": "/db/query",
+      "status_code": 200
+    }
+  }
+]

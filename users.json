@@ -1,0 +1,9 @@
+{
+  "riya.test@finbank.com": {
+    "password_hash": "bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f",
+    "role": "USER",
+    "name": "Riya Patel",
+    "account_number": "FB-2845-4082",
+    "balance": 50000.0
+  }
+}

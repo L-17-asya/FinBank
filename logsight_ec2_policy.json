@@ -1,0 +1,37 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "S3StructuredLogAccess",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:GetObject", "s3:ListBucket"],
+      "Resource": [
+        "arn:aws:s3:::logsight-structured-logs-sailasya",
+        "arn:aws:s3:::logsight-structured-logs-sailasya/*"
+      ]
+    },
+    {
+      "Sid": "DynamoDBLogMetadataAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:PutItem",
+        "dynamodb:GetItem",
+        "dynamodb:Query",
+        "dynamodb:UpdateItem",
+        "dynamodb:BatchWriteItem"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:158343035933:table/LogRecords",
+        "arn:aws:dynamodb:ap-south-1:158343035933:table/ErrorSignatures",
+        "arn:aws:dynamodb:ap-south-1:158343035933:table/Incidents",
+        "arn:aws:dynamodb:ap-south-1:158343035933:table/AlertHistory"
+      ]
+    },
+    {
+      "Sid": "SNSAlertPublish",
+      "Effect": "Allow",
+      "Action": ["sns:Publish", "sns:Subscribe"],
+      "Resource": "arn:aws:sns:ap-south-1:158343035933:logsight-alerts"
+    }
+  ]
+}

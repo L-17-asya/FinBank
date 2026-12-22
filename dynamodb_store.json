@@ -1,0 +1,4111 @@
+{
+  "logs": [
+    {
+      "timestamp": "2026-12-22T06:10:07.122607Z",
+      "log_id": "DEMO-090D-023",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:10:02.122607Z",
+      "log_id": "DEMO-090D-022",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:57.122607Z",
+      "log_id": "DEMO-090D-021",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:56.798049Z",
+      "log_id": "AUTH-AB1BA7",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful ADMIN portal login: admin@finbank.com",
+      "trace_id": "TRACE-AUTH-8BBE1C",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:52.122607Z",
+      "log_id": "DEMO-090D-020",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:47.122607Z",
+      "log_id": "DEMO-090D-019",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:42.122607Z",
+      "log_id": "DEMO-090D-018",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:38.672908Z",
+      "log_id": "AUTH-2DE73D",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-3C7640",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:37.122607Z",
+      "log_id": "DEMO-090D-017",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:32.122607Z",
+      "log_id": "DEMO-090D-016",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:27.122607Z",
+      "log_id": "DEMO-090D-015",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:22.122607Z",
+      "log_id": "DEMO-090D-014",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:17.122607Z",
+      "log_id": "DEMO-090D-013",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:12.122607Z",
+      "log_id": "DEMO-090D-012",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:07.122607Z",
+      "log_id": "DEMO-090D-011",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:09:02.122607Z",
+      "log_id": "DEMO-090D-010",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:57.122607Z",
+      "log_id": "DEMO-090D-009",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:52.122607Z",
+      "log_id": "DEMO-090D-008",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:47.122607Z",
+      "log_id": "DEMO-090D-007",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:42.122607Z",
+      "log_id": "DEMO-090D-006",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:37.122607Z",
+      "log_id": "DEMO-090D-005",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:32.122607Z",
+      "log_id": "DEMO-090D-004",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:27.122607Z",
+      "log_id": "DEMO-090D-003",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:22.122607Z",
+      "log_id": "DEMO-090D-002",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:17.122607Z",
+      "log_id": "DEMO-090D-001",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-090D-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-22T06:08:12.122607Z",
+      "log_id": "DEMO-090D-000",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-090D-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-22T04:20:00.316177Z",
+      "log_id": "AUTH-734144",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful ADMIN portal login: admin@finbank.com",
+      "trace_id": "TRACE-AUTH-ABA3D6",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T04:08:37.537630Z",
+      "log_id": "AUTH-9B9207",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-0C01EA",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T04:08:34.639549Z",
+      "log_id": "AUTH-16A6C0",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Banking login failed for lasya@gmail.com (USER)",
+      "trace_id": "TRACE-AUTH-9E26EA",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 401,
+        "portal": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-22T04:01:47.762865Z",
+      "log_id": "AUTH-47FC18",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful ADMIN portal login: admin@finbank.com",
+      "trace_id": "TRACE-AUTH-EDE71B",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T04:00:55.765302Z",
+      "log_id": "AUTH-7CD9CC",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-6D1FAC",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T04:00:33.806467Z",
+      "log_id": "AUTH-6905DD",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: riya.test@finbank.com",
+      "trace_id": "TRACE-AUTH-3D9E42",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T04:00:33.783387Z",
+      "log_id": "SIGNUP-D26F5E",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "New FinBank customer account created: riya.test@finbank.com (FB-2845-4082)",
+      "trace_id": "TRACE-REG-A164EF",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/signup",
+        "status_code": 201,
+        "user": "riya.test@finbank.com"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T03:56:56.372269Z",
+      "log_id": "AUTH-B3F1D9",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-93F00A",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-22T03:53:26.052385Z",
+      "log_id": "AUTH-D6406F",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-AABFBD",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:59.478302Z",
+      "log_id": "BNK-0359F3",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: NEFT/IMPS transfer of INR 2500.00 to HDFC-9921-4402 timed out",
+      "trace_id": "TRACE-BNK-D758F3",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/transfer",
+        "status_code": 500,
+        "user": "user@finbank.com",
+        "amount": 2500.0
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:57.349954Z",
+      "log_id": "BNK-0CFE0B",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Banking Bill succeeded: INR 1450.00 (HDFC-9921-4402)",
+      "trace_id": "TRACE-BNK-66950C",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/bill",
+        "status_code": 200,
+        "user": "user@finbank.com",
+        "amount": 1450.0
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:57.025125Z",
+      "log_id": "BNK-DA09AD",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Banking Bill succeeded: INR 1450.00 (HDFC-9921-4402)",
+      "trace_id": "TRACE-BNK-6D78B7",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/bill",
+        "status_code": 200,
+        "user": "user@finbank.com",
+        "amount": 1450.0
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:53.809811Z",
+      "log_id": "BNK-6073E4",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Banking Balance completed successfully",
+      "trace_id": "TRACE-BNK-396AD8",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/balance",
+        "status_code": 200,
+        "user": "user@finbank.com",
+        "amount": 0.0
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:50.534729Z",
+      "log_id": "BNK-850A67",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Banking Transfer succeeded: INR 2500.00 (HDFC-9921-4402)",
+      "trace_id": "TRACE-BNK-4B5083",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/transfer",
+        "status_code": 200,
+        "user": "user@finbank.com",
+        "amount": 2500.0
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:50:43.903289Z",
+      "log_id": "AUTH-C5F2BB",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-7F1568",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:49:04.181141Z",
+      "log_id": "DEMO-8602-023",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:49:01.762483Z",
+      "log_id": "AUTH-F93097",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful ADMIN portal login: admin@finbank.com",
+      "trace_id": "TRACE-AUTH-8E1D21",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:59.181141Z",
+      "log_id": "DEMO-8602-022",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:57.862524Z",
+      "log_id": "AUTH-989DA3",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Banking login failed for lasya@gmail.com (ADMIN)",
+      "trace_id": "TRACE-AUTH-CE0BE7",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 401,
+        "portal": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:54.181141Z",
+      "log_id": "DEMO-8602-021",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:49.181141Z",
+      "log_id": "DEMO-8602-020",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-5",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:44.181141Z",
+      "log_id": "DEMO-8602-019",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:39.181141Z",
+      "log_id": "DEMO-8602-018",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:38.461027Z",
+      "log_id": "AUTH-C5D5FD",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-B609C3",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:34.181141Z",
+      "log_id": "DEMO-8602-017",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:29.181141Z",
+      "log_id": "DEMO-8602-016",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-4",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:24.181141Z",
+      "log_id": "DEMO-8602-015",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:19.181141Z",
+      "log_id": "DEMO-8602-014",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:14.261835Z",
+      "log_id": "AUTH-8B9B61",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Banking login failed for lasya@gmail.com (USER)",
+      "trace_id": "TRACE-AUTH-88A8E1",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 401,
+        "portal": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:14.181141Z",
+      "log_id": "DEMO-8602-013",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:09.181141Z",
+      "log_id": "DEMO-8602-012",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-3",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:48:04.181141Z",
+      "log_id": "DEMO-8602-011",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:59.181141Z",
+      "log_id": "DEMO-8602-010",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:54.181141Z",
+      "log_id": "DEMO-8602-009",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:49.181141Z",
+      "log_id": "DEMO-8602-008",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-2",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:44.181141Z",
+      "log_id": "DEMO-8602-007",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:39.181141Z",
+      "log_id": "DEMO-8602-006",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:34.181141Z",
+      "log_id": "DEMO-8602-005",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:29.181141Z",
+      "log_id": "DEMO-8602-004",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-1",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:24.181141Z",
+      "log_id": "DEMO-8602-003",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:19.181141Z",
+      "log_id": "DEMO-8602-002",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:14.181141Z",
+      "log_id": "DEMO-8602-001",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout after 5000ms",
+      "trace_id": "TRACE-DEMO-8602-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 504,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:47:09.181141Z",
+      "log_id": "DEMO-8602-000",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: pool exhausted",
+      "trace_id": "TRACE-DEMO-8602-0",
+      "host": "ec2-instance-01",
+      "metadata": {
+        "endpoint": "/db/pool",
+        "status_code": 503,
+        "pool_active": 100,
+        "pool_max": 100
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:46:43.171221Z",
+      "log_id": "BNK-95AC56",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: NEFT/IMPS transfer of INR 2500.00 to HDFC-9921 timed out",
+      "trace_id": "TRACE-BNK-5CD8B8",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/banking/transfer",
+        "status_code": 500,
+        "user": "user@finbank.com",
+        "amount": 2500.0
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:46:43.153127Z",
+      "log_id": "AUTH-813544",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful ADMIN portal login: admin@finbank.com",
+      "trace_id": "TRACE-AUTH-B84F88",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "ADMIN"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:46:43.136692Z",
+      "log_id": "AUTH-19871E",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Successful USER portal login: user@finbank.com",
+      "trace_id": "TRACE-AUTH-CAE6C1",
+      "host": "ec2-finbank-01",
+      "metadata": {
+        "endpoint": "/api/auth/login",
+        "status_code": 200,
+        "role": "USER"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:45:05.576881Z",
+      "log_id": "BNK1101",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-31",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:45:03.576881Z",
+      "log_id": "BNK1098",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-28",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:45:03.576881Z",
+      "log_id": "BNK1105",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3035",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:57.576881Z",
+      "log_id": "BNK1073",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-1",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:48.576881Z",
+      "log_id": "BNK1085",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-5",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:45.576881Z",
+      "log_id": "BNK1081",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-3",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:34.576881Z",
+      "log_id": "BNK1089",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-19",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:25.576881Z",
+      "log_id": "BNK1091",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-21",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:23.576881Z",
+      "log_id": "BNK1099",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-29",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:44:09.576881Z",
+      "log_id": "BNK1076",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-2",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:58.576881Z",
+      "log_id": "BNK1111",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-3041",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:54.576881Z",
+      "log_id": "BNK1102",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-32",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:53.576881Z",
+      "log_id": "BNK1083",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-4",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:52.576881Z",
+      "log_id": "BNK1075",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-1",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:52.576881Z",
+      "log_id": "BNK1082",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-4",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:51.576881Z",
+      "log_id": "BNK1097",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-27",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:44.576881Z",
+      "log_id": "BNK1107",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3037",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:38.576881Z",
+      "log_id": "BNK1104",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-34",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:38.576881Z",
+      "log_id": "BNK1108",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3038",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:36.576881Z",
+      "log_id": "BNK1074",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-1",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:36.576881Z",
+      "log_id": "BNK1116",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-3046",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:35.576881Z",
+      "log_id": "BNK1080",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-3",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:33.576881Z",
+      "log_id": "BNK1093",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-23",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:32.576881Z",
+      "log_id": "BNK1118",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-3048",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:30.576881Z",
+      "log_id": "BNK1090",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-20",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:27.576881Z",
+      "log_id": "BNK1119",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3049",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:26.576881Z",
+      "log_id": "BNK1071",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-0",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:16.576881Z",
+      "log_id": "BNK1113",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-3043",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:10.576881Z",
+      "log_id": "BNK1114",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-3044",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:08.576881Z",
+      "log_id": "BNK1094",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-24",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:06.576881Z",
+      "log_id": "BNK1103",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-33",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:43:04.576881Z",
+      "log_id": "BNK1112",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3042",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:55.576881Z",
+      "log_id": "BNK1078",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-2",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:44.576881Z",
+      "log_id": "BNK1070",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-0",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:27.576881Z",
+      "log_id": "BNK1079",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-3",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:23.576881Z",
+      "log_id": "BNK1087",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-5",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:14.576881Z",
+      "log_id": "BNK1077",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-2",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:14.576881Z",
+      "log_id": "BNK1115",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-3045",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:10.576881Z",
+      "log_id": "BNK1109",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-3039",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:09.576881Z",
+      "log_id": "BNK1110",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-3040",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:42:03.576881Z",
+      "log_id": "BNK1095",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-25",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:54.576881Z",
+      "log_id": "BNK1092",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-22",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:39.576881Z",
+      "log_id": "BNK1088",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-PAY-18",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:37.576881Z",
+      "log_id": "BNK1106",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-3036",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:34.576881Z",
+      "log_id": "BNK1100",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-30",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:31.576881Z",
+      "log_id": "BNK1117",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-3047",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:28.576881Z",
+      "log_id": "BNK1086",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-5",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:25.576881Z",
+      "log_id": "BNK1072",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-0",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:23.576881Z",
+      "log_id": "BNK1096",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-AUTH-26",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:41:22.576881Z",
+      "log_id": "BNK1084",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-LEDGER-SPIKE-4",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T09:30:12.576881Z",
+      "log_id": "BNK1028",
+      "service": "order-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Fixed deposit / standing instruction created",
+      "trace_id": "TRACE-BNK-2028",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/instructions",
+        "status_code": 201,
+        "latency_ms": 105,
+        "sector": "banking"
+      },
+      "service_category": "Order",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:27:12.576881Z",
+      "log_id": "BNK1047",
+      "service": "notification-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2047",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 169,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:25:12.576881Z",
+      "log_id": "BNK1043",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2043",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 144,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:24:12.576881Z",
+      "log_id": "BNK1004",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2004",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 105,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:23:12.576881Z",
+      "log_id": "BNK1033",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2033",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 158,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:22:12.576881Z",
+      "log_id": "BNK1011",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-BNK-2011",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:22:12.576881Z",
+      "log_id": "BNK1037",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2037",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 55,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:21:12.576881Z",
+      "log_id": "BNK1027",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_DECLINED",
+      "message": "Payment processing failure: debit card authorization declined by switch",
+      "trace_id": "TRACE-BNK-2027",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/card",
+        "status_code": 402,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:21:12.576881Z",
+      "log_id": "BNK1059",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2059",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 61,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:17:12.576881Z",
+      "log_id": "BNK1012",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "VAL_400",
+      "message": "Validation failed: invalid IFSC code in beneficiary request",
+      "trace_id": "TRACE-BNK-2012",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/beneficiary",
+        "status_code": 400,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "VALIDATION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T09:09:12.576881Z",
+      "log_id": "BNK1025",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2025",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 128,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:09:12.576881Z",
+      "log_id": "BNK1039",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2039",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 178,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:06:12.576881Z",
+      "log_id": "BNK1054",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_DECLINED",
+      "message": "Payment processing failure: debit card authorization declined by switch",
+      "trace_id": "TRACE-BNK-2054",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/card",
+        "status_code": 402,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T09:02:12.576881Z",
+      "log_id": "BNK1014",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2014",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 135,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T09:00:12.576881Z",
+      "log_id": "BNK1030",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2030",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 104,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:56:12.576881Z",
+      "log_id": "BNK1017",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2017",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 26,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:50:12.576881Z",
+      "log_id": "BNK1052",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2052",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 47,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:43:12.576881Z",
+      "log_id": "BNK1038",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2038",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 120,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:32:12.576881Z",
+      "log_id": "BNK1051",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2051",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 151,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:31:12.576881Z",
+      "log_id": "BNK1010",
+      "service": "order-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "API_500",
+      "message": "Internal server error while scheduling recurring loan EMI",
+      "trace_id": "TRACE-BNK-2010",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/emi",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Order",
+      "error_taxonomy": "API_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T08:31:12.576881Z",
+      "log_id": "BNK1049",
+      "service": "notification-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2049",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 53,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:27:12.576881Z",
+      "log_id": "BNK1029",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: core banking ledger pool exhausted",
+      "trace_id": "TRACE-BNK-2029",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/connect",
+        "status_code": 503,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T08:21:12.576881Z",
+      "log_id": "BNK1044",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2044",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 174,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:21:12.576881Z",
+      "log_id": "BNK1061",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "NET_TIMEOUT",
+      "message": "Network error: OTP SMS gateway timeout",
+      "trace_id": "TRACE-BNK-2061",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/otp",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NETWORK_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T08:20:12.576881Z",
+      "log_id": "BNK1068",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2068",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 119,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:18:12.576881Z",
+      "log_id": "BNK1040",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2040",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 139,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:18:12.576881Z",
+      "log_id": "BNK1042",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "AUTH_403",
+      "message": "Access denied: unauthorized wire-transfer limit override attempt",
+      "trace_id": "TRACE-BNK-2042",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/admin/limits",
+        "status_code": 403,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHORIZATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T08:15:12.576881Z",
+      "log_id": "BNK1045",
+      "service": "order-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Fixed deposit / standing instruction created",
+      "trace_id": "TRACE-BNK-2045",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/instructions",
+        "status_code": 201,
+        "latency_ms": 120,
+        "sector": "banking"
+      },
+      "service_category": "Order",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:14:12.576881Z",
+      "log_id": "BNK1018",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-BNK-2018",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T08:13:12.576881Z",
+      "log_id": "BNK1066",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2066",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 179,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T08:01:12.576881Z",
+      "log_id": "BNK1057",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "PAY_500",
+      "message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "trace_id": "TRACE-BNK-2057",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 500,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T07:56:12.576881Z",
+      "log_id": "BNK1063",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2063",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 140,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:54:12.576881Z",
+      "log_id": "BNK1035",
+      "service": "user-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2035",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 166,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:51:12.576881Z",
+      "log_id": "BNK1055",
+      "service": "authentication-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2055",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 101,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:44:12.576881Z",
+      "log_id": "BNK1036",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2036",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 164,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:41:12.576881Z",
+      "log_id": "BNK1046",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2046",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 70,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:36:12.576881Z",
+      "log_id": "BNK1034",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2034",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 86,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:33:12.576881Z",
+      "log_id": "BNK1053",
+      "service": "user-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2053",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 106,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:31:12.576881Z",
+      "log_id": "BNK1041",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2041",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 59,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:22:12.576881Z",
+      "log_id": "BNK1050",
+      "service": "database-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2050",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 65,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:21:12.576881Z",
+      "log_id": "BNK1032",
+      "service": "order-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Fixed deposit / standing instruction created",
+      "trace_id": "TRACE-BNK-2032",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/instructions",
+        "status_code": 201,
+        "latency_ms": 91,
+        "sector": "banking"
+      },
+      "service_category": "Order",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:20:12.576881Z",
+      "log_id": "BNK1016",
+      "service": "user-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2016",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 129,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:20:12.576881Z",
+      "log_id": "BNK1024",
+      "service": "authentication-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2024",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 17,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:15:12.576881Z",
+      "log_id": "BNK1007",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2007",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 122,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:12:12.576881Z",
+      "log_id": "BNK1058",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2058",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 167,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:06:12.576881Z",
+      "log_id": "BNK1006",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2006",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 94,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T07:03:12.576881Z",
+      "log_id": "BNK1031",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "AUTH_401",
+      "message": "Authentication failed: invalid netbanking MPIN/password",
+      "trace_id": "TRACE-BNK-2031",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 401,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHENTICATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T07:02:12.576881Z",
+      "log_id": "BNK1048",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2048",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 74,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:57:12.576881Z",
+      "log_id": "BNK1065",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "PAY_DECLINED",
+      "message": "Payment processing failure: debit card authorization declined by switch",
+      "trace_id": "TRACE-BNK-2065",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/card",
+        "status_code": 402,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "PAYMENT_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T06:56:12.576881Z",
+      "log_id": "BNK1003",
+      "service": "payment-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2003",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 99,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:56:12.576881Z",
+      "log_id": "BNK1009",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "AUTH_403",
+      "message": "Access denied: unauthorized wire-transfer limit override attempt",
+      "trace_id": "TRACE-BNK-2009",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/admin/limits",
+        "status_code": 403,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHORIZATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T06:54:12.576881Z",
+      "log_id": "BNK1026",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "ERROR",
+      "error_code": "DB_TIMEOUT",
+      "message": "Database connection timeout querying core banking ledger",
+      "trace_id": "TRACE-BNK-2026",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_TIMEOUT"
+    },
+    {
+      "timestamp": "2026-12-21T06:53:12.576881Z",
+      "log_id": "BNK1008",
+      "service": "user-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2008",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 128,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:45:12.576881Z",
+      "log_id": "BNK1019",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2019",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 22,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:41:12.576881Z",
+      "log_id": "BNK1069",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2069",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 67,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:38:12.576881Z",
+      "log_id": "BNK1023",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "CRITICAL",
+      "error_code": "DB_CONN_ERR",
+      "message": "Database connection failed: core banking ledger pool exhausted",
+      "trace_id": "TRACE-BNK-2023",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/connect",
+        "status_code": 503,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T06:38:12.576881Z",
+      "log_id": "BNK1056",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "NET_TIMEOUT",
+      "message": "Network error: OTP SMS gateway timeout",
+      "trace_id": "TRACE-BNK-2056",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/otp",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NETWORK_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T06:36:12.576881Z",
+      "log_id": "BNK1015",
+      "service": "order-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Fixed deposit / standing instruction created",
+      "trace_id": "TRACE-BNK-2015",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/banking/instructions",
+        "status_code": 201,
+        "latency_ms": 147,
+        "sector": "banking"
+      },
+      "service_category": "Order",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:31:12.576881Z",
+      "log_id": "BNK1067",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "AUTH_403",
+      "message": "Access denied: unauthorized wire-transfer limit override attempt",
+      "trace_id": "TRACE-BNK-2067",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/admin/limits",
+        "status_code": 403,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "AUTHORIZATION_FAILURE"
+    },
+    {
+      "timestamp": "2026-12-21T06:27:12.576881Z",
+      "log_id": "BNK1013",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2013",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 114,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:19:12.576881Z",
+      "log_id": "BNK1005",
+      "service": "notification-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "SMS & email transaction alert delivered to customer",
+      "trace_id": "TRACE-BNK-2005",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/alert",
+        "status_code": 200,
+        "latency_ms": 138,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:17:12.576881Z",
+      "log_id": "BNK1000",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2000",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 77,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:17:12.576881Z",
+      "log_id": "BNK1060",
+      "service": "payment-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2060",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 49,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:16:12.576881Z",
+      "log_id": "BNK1062",
+      "service": "notification-service",
+      "environment": "production",
+      "severity": "WARNING",
+      "error_code": "NET_TIMEOUT",
+      "message": "Network error: OTP SMS gateway timeout",
+      "trace_id": "TRACE-BNK-2062",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/notifications/otp",
+        "status_code": 504,
+        "sector": "banking"
+      },
+      "service_category": "Notification",
+      "error_taxonomy": "NETWORK_ERROR"
+    },
+    {
+      "timestamp": "2026-12-21T06:15:12.576881Z",
+      "log_id": "BNK1001",
+      "service": "authentication-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2001",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 60,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T06:12:12.576881Z",
+      "log_id": "BNK1022",
+      "service": "authentication-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2022",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 64,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T05:59:12.576881Z",
+      "log_id": "BNK1064",
+      "service": "authentication-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer MFA login verified via OTP",
+      "trace_id": "TRACE-BNK-2064",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/banking/auth/login",
+        "status_code": 200,
+        "latency_ms": 21,
+        "sector": "banking"
+      },
+      "service_category": "Authentication",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T05:57:12.576881Z",
+      "log_id": "BNK1020",
+      "service": "payment-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "IMPS/NEFT fund transfer settled successfully",
+      "trace_id": "TRACE-BNK-2020",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/api/payments/transfer",
+        "status_code": 200,
+        "latency_ms": 161,
+        "sector": "banking"
+      },
+      "service_category": "Payment",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T05:57:12.576881Z",
+      "log_id": "BNK1021",
+      "service": "database-service",
+      "environment": "production",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Core banking ledger balance query completed in 14ms",
+      "trace_id": "TRACE-BNK-2021",
+      "host": "ec2-banking-02",
+      "metadata": {
+        "endpoint": "/db/accounts/ledger",
+        "status_code": 200,
+        "latency_ms": 68,
+        "sector": "banking"
+      },
+      "service_category": "Database",
+      "error_taxonomy": "NORMAL_EVENT"
+    },
+    {
+      "timestamp": "2026-12-21T05:51:12.576881Z",
+      "log_id": "BNK1002",
+      "service": "user-service",
+      "environment": "staging",
+      "severity": "INFO",
+      "error_code": "NONE",
+      "message": "Customer KYC profile and account summary loaded",
+      "trace_id": "TRACE-BNK-2002",
+      "host": "ec2-banking-01",
+      "metadata": {
+        "endpoint": "/api/accounts/profile",
+        "status_code": 200,
+        "latency_ms": 133,
+        "sector": "banking"
+      },
+      "service_category": "User",
+      "error_taxonomy": "NORMAL_EVENT"
+    }
+  ],
+  "signatures": [
+    {
+      "signature_id": "DATABASE_TIMEOUT_DB_TIMEOUT",
+      "error_taxonomy": "DATABASE_TIMEOUT",
+      "error_code": "DB_TIMEOUT",
+      "sample_message": "Database connection timeout querying core banking ledger",
+      "service": "database-service",
+      "affected_services": [
+        "database-service"
+      ],
+      "severity": "CRITICAL",
+      "occurrence_count": 51,
+      "recurrence_percent": 48.1,
+      "first_seen": "2026-12-21T06:54:12.576881Z",
+      "last_seen": "2026-12-22T06:10:07.122607Z",
+      "log_ids": [
+        "DEMO-090D-010",
+        "DEMO-090D-011",
+        "DEMO-090D-013",
+        "DEMO-090D-014",
+        "DEMO-090D-016",
+        "DEMO-090D-017",
+        "DEMO-090D-019",
+        "DEMO-090D-020",
+        "DEMO-090D-022",
+        "DEMO-090D-023"
+      ]
+    },
+    {
+      "signature_id": "DATABASE_CONNECTION_ERROR_DB_CONN_ERR",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR",
+      "error_code": "DB_CONN_ERR",
+      "sample_message": "Database connection failed: core banking ledger pool exhausted",
+      "service": "database-service",
+      "affected_services": [
+        "database-service"
+      ],
+      "severity": "CRITICAL",
+      "occurrence_count": 18,
+      "recurrence_percent": 17.0,
+      "first_seen": "2026-12-21T06:38:12.576881Z",
+      "last_seen": "2026-12-22T06:09:57.122607Z",
+      "log_ids": [
+        "DEMO-8602-018",
+        "DEMO-8602-021",
+        "DEMO-090D-000",
+        "DEMO-090D-003",
+        "DEMO-090D-006",
+        "DEMO-090D-009",
+        "DEMO-090D-012",
+        "DEMO-090D-015",
+        "DEMO-090D-018",
+        "DEMO-090D-021"
+      ]
+    },
+    {
+      "signature_id": "AUTHENTICATION_FAILURE_AUTH_401",
+      "error_taxonomy": "AUTHENTICATION_FAILURE",
+      "error_code": "AUTH_401",
+      "sample_message": "Authentication failed: invalid netbanking MPIN/password",
+      "service": "authentication-service",
+      "affected_services": [
+        "authentication-service"
+      ],
+      "severity": "ERROR",
+      "occurrence_count": 15,
+      "recurrence_percent": 14.2,
+      "first_seen": "2026-12-21T07:03:12.576881Z",
+      "last_seen": "2026-12-22T04:08:34.639549Z",
+      "log_ids": [
+        "BNK1103",
+        "BNK1104",
+        "BNK1097",
+        "BNK1102",
+        "BNK1099",
+        "BNK1098",
+        "BNK1101",
+        "AUTH-8B9B61",
+        "AUTH-989DA3",
+        "AUTH-16A6C0"
+      ]
+    },
+    {
+      "signature_id": "PAYMENT_FAILURE_PAY_500",
+      "error_taxonomy": "PAYMENT_FAILURE",
+      "error_code": "PAY_500",
+      "sample_message": "Payment processing failure: UPI/IMPS gateway settlement timeout",
+      "service": "payment-service",
+      "affected_services": [
+        "payment-service"
+      ],
+      "severity": "CRITICAL",
+      "occurrence_count": 11,
+      "recurrence_percent": 10.4,
+      "first_seen": "2026-12-21T08:01:12.576881Z",
+      "last_seen": "2026-12-21T09:50:59.478302Z",
+      "log_ids": [
+        "BNK1088",
+        "BNK1092",
+        "BNK1095",
+        "BNK1094",
+        "BNK1090",
+        "BNK1093",
+        "BNK1091",
+        "BNK1089",
+        "BNK-95AC56",
+        "BNK-0359F3"
+      ]
+    },
+    {
+      "signature_id": "PAYMENT_FAILURE_PAY_DECLINED",
+      "error_taxonomy": "PAYMENT_FAILURE",
+      "error_code": "PAY_DECLINED",
+      "sample_message": "Payment processing failure: debit card authorization declined by switch",
+      "service": "payment-service",
+      "affected_services": [
+        "payment-service"
+      ],
+      "severity": "ERROR",
+      "occurrence_count": 3,
+      "recurrence_percent": 2.8,
+      "first_seen": "2026-12-21T06:57:12.576881Z",
+      "last_seen": "2026-12-21T09:21:12.576881Z",
+      "log_ids": [
+        "BNK1065",
+        "BNK1054",
+        "BNK1027"
+      ]
+    },
+    {
+      "signature_id": "NETWORK_ERROR_NET_TIMEOUT",
+      "error_taxonomy": "NETWORK_ERROR",
+      "error_code": "NET_TIMEOUT",
+      "sample_message": "Network error: OTP SMS gateway timeout",
+      "service": "notification-service",
+      "affected_services": [
+        "notification-service"
+      ],
+      "severity": "WARNING",
+      "occurrence_count": 3,
+      "recurrence_percent": 2.8,
+      "first_seen": "2026-12-21T06:16:12.576881Z",
+      "last_seen": "2026-12-21T08:21:12.576881Z",
+      "log_ids": [
+        "BNK1062",
+        "BNK1056",
+        "BNK1061"
+      ]
+    },
+    {
+      "signature_id": "AUTHORIZATION_FAILURE_AUTH_403",
+      "error_taxonomy": "AUTHORIZATION_FAILURE",
+      "error_code": "AUTH_403",
+      "sample_message": "Access denied: unauthorized wire-transfer limit override attempt",
+      "service": "authentication-service",
+      "affected_services": [
+        "authentication-service"
+      ],
+      "severity": "WARNING",
+      "occurrence_count": 3,
+      "recurrence_percent": 2.8,
+      "first_seen": "2026-12-21T06:31:12.576881Z",
+      "last_seen": "2026-12-21T08:18:12.576881Z",
+      "log_ids": [
+        "BNK1067",
+        "BNK1009",
+        "BNK1042"
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "incident_id": "INC-DATABA-001",
+      "title": "Database Connection / Query Timeout",
+      "service": "database-service",
+      "affected_services": [
+        "database-service"
+      ],
+      "severity": "CRITICAL",
+      "error_signature": "DATABASE_TIMEOUT_DB_TIMEOUT",
+      "error_taxonomy": "DATABASE_TIMEOUT",
+      "occurrence_count": 51,
+      "first_occurrence": "2026-12-21T06:54:12.576881Z",
+      "last_occurrence": "2026-12-22T06:10:07.122607Z",
+      "suspected_root_cause": "Rule-based suspected cause: Slow queries, lock contention, or network latency may be causing database timeouts.",
+      "is_confirmed": false,
+      "evidence": [
+        "51 occurrences of signature DATABASE_TIMEOUT_DB_TIMEOUT in database-service.",
+        "First seen: 2026-12-21T06:54:12.576881Z | Last seen: 2026-12-22T06:10:07.122607Z.",
+        "Sample message: \"Database connection timeout querying core banking ledger\""
+      ],
+      "recommended_actions": [
+        "Inspect slow query logs and missing database indexes.",
+        "Check for long-running transactions or deadlocks.",
+        "Verify connection pool wait timeout settings.",
+        "Monitor database CPU, memory, and IOPS utilization."
+      ],
+      "related_log_ids": [
+        "DEMO-090D-010",
+        "DEMO-090D-011",
+        "DEMO-090D-013",
+        "DEMO-090D-014",
+        "DEMO-090D-016",
+        "DEMO-090D-017",
+        "DEMO-090D-019",
+        "DEMO-090D-020",
+        "DEMO-090D-022",
+        "DEMO-090D-023"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-DATABA-002",
+      "title": "Database Connection Failure",
+      "service": "database-service",
+      "affected_services": [
+        "database-service"
+      ],
+      "severity": "CRITICAL",
+      "error_signature": "DATABASE_CONNECTION_ERROR_DB_CONN_ERR",
+      "error_taxonomy": "DATABASE_CONNECTION_ERROR",
+      "occurrence_count": 18,
+      "first_occurrence": "2026-12-21T06:38:12.576881Z",
+      "last_occurrence": "2026-12-22T06:09:57.122607Z",
+      "suspected_root_cause": "Rule-based suspected cause: Database service may be unavailable, unreachable, or exhausting connection pool slots.",
+      "is_confirmed": false,
+      "evidence": [
+        "18 occurrences of signature DATABASE_CONNECTION_ERROR_DB_CONN_ERR in database-service.",
+        "First seen: 2026-12-21T06:38:12.576881Z | Last seen: 2026-12-22T06:09:57.122607Z.",
+        "Sample message: \"Database connection failed: core banking ledger pool exhausted\""
+      ],
+      "recommended_actions": [
+        "Verify database server availability and health checks.",
+        "Check database connection pool limits and active connections.",
+        "Inspect VPC security groups and network routes between services and database.",
+        "Review recent database configuration or credential changes."
+      ],
+      "related_log_ids": [
+        "DEMO-8602-018",
+        "DEMO-8602-021",
+        "DEMO-090D-000",
+        "DEMO-090D-003",
+        "DEMO-090D-006",
+        "DEMO-090D-009",
+        "DEMO-090D-012",
+        "DEMO-090D-015",
+        "DEMO-090D-018",
+        "DEMO-090D-021"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-AUTHEN-003",
+      "title": "Repeated Authentication Failures",
+      "service": "authentication-service",
+      "affected_services": [
+        "authentication-service"
+      ],
+      "severity": "ERROR",
+      "error_signature": "AUTHENTICATION_FAILURE_AUTH_401",
+      "error_taxonomy": "AUTHENTICATION_FAILURE",
+      "occurrence_count": 15,
+      "first_occurrence": "2026-12-21T07:03:12.576881Z",
+      "last_occurrence": "2026-12-22T04:08:34.639549Z",
+      "suspected_root_cause": "Rule-based suspected cause: Expired signing keys, misconfigured auth provider, or repeated invalid login attempts.",
+      "is_confirmed": false,
+      "evidence": [
+        "15 occurrences of signature AUTHENTICATION_FAILURE_AUTH_401 in authentication-service.",
+        "First seen: 2026-12-21T07:03:12.576881Z | Last seen: 2026-12-22T04:08:34.639549Z.",
+        "Sample message: \"Authentication failed: invalid netbanking MPIN/password\""
+      ],
+      "recommended_actions": [
+        "Verify JWT/token signing secrets and expiration settings.",
+        "Inspect source IPs for potential credential-stuffing attempts.",
+        "Check identity provider connectivity and clock skew.",
+        "Review rate-limiting rules on /api/login."
+      ],
+      "related_log_ids": [
+        "BNK1103",
+        "BNK1104",
+        "BNK1097",
+        "BNK1102",
+        "BNK1099",
+        "BNK1098",
+        "BNK1101",
+        "AUTH-8B9B61",
+        "AUTH-989DA3",
+        "AUTH-16A6C0"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-PAYMEN-004",
+      "title": "Payment Processing Failure",
+      "service": "payment-service",
+      "affected_services": [
+        "payment-service"
+      ],
+      "severity": "CRITICAL",
+      "error_signature": "PAYMENT_FAILURE_PAY_500",
+      "error_taxonomy": "PAYMENT_FAILURE",
+      "occurrence_count": 11,
+      "first_occurrence": "2026-12-21T08:01:12.576881Z",
+      "last_occurrence": "2026-12-21T09:50:59.478302Z",
+      "suspected_root_cause": "Rule-based suspected cause: Downstream payment gateway outage, API timeout, or invalid merchant configuration.",
+      "is_confirmed": false,
+      "evidence": [
+        "11 occurrences of signature PAYMENT_FAILURE_PAY_500 in payment-service.",
+        "First seen: 2026-12-21T08:01:12.576881Z | Last seen: 2026-12-21T09:50:59.478302Z.",
+        "Sample message: \"Payment processing failure: debit card authorization declined by switch\""
+      ],
+      "recommended_actions": [
+        "Check payment gateway status page and API latency.",
+        "Verify API keys, webhook signatures, and retry queues.",
+        "Inspect failed transaction payloads for validation mismatches.",
+        "Enable circuit breaker or fallback payment notification."
+      ],
+      "related_log_ids": [
+        "BNK1088",
+        "BNK1092",
+        "BNK1095",
+        "BNK1094",
+        "BNK1090",
+        "BNK1093",
+        "BNK1091",
+        "BNK1089",
+        "BNK-95AC56",
+        "BNK-0359F3"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-PAYMEN-005",
+      "title": "Payment Processing Failure",
+      "service": "payment-service",
+      "affected_services": [
+        "payment-service"
+      ],
+      "severity": "ERROR",
+      "error_signature": "PAYMENT_FAILURE_PAY_DECLINED",
+      "error_taxonomy": "PAYMENT_FAILURE",
+      "occurrence_count": 3,
+      "first_occurrence": "2026-12-21T06:57:12.576881Z",
+      "last_occurrence": "2026-12-21T09:21:12.576881Z",
+      "suspected_root_cause": "Rule-based suspected cause: Downstream payment gateway outage, API timeout, or invalid merchant configuration.",
+      "is_confirmed": false,
+      "evidence": [
+        "3 occurrences of signature PAYMENT_FAILURE_PAY_DECLINED in payment-service.",
+        "First seen: 2026-12-21T06:57:12.576881Z | Last seen: 2026-12-21T09:21:12.576881Z.",
+        "Sample message: \"Payment processing failure: debit card authorization declined by switch\""
+      ],
+      "recommended_actions": [
+        "Check payment gateway status page and API latency.",
+        "Verify API keys, webhook signatures, and retry queues.",
+        "Inspect failed transaction payloads for validation mismatches.",
+        "Enable circuit breaker or fallback payment notification."
+      ],
+      "related_log_ids": [
+        "BNK1065",
+        "BNK1054",
+        "BNK1027"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-NETWOR-006",
+      "title": "Network Connectivity / Gateway Error",
+      "service": "notification-service",
+      "affected_services": [
+        "notification-service"
+      ],
+      "severity": "WARNING",
+      "error_signature": "NETWORK_ERROR_NET_TIMEOUT",
+      "error_taxonomy": "NETWORK_ERROR",
+      "occurrence_count": 3,
+      "first_occurrence": "2026-12-21T06:16:12.576881Z",
+      "last_occurrence": "2026-12-21T08:21:12.576881Z",
+      "suspected_root_cause": "Rule-based suspected cause: Upstream service timeout, DNS resolution error, or transient network interruption.",
+      "is_confirmed": false,
+      "evidence": [
+        "3 occurrences of signature NETWORK_ERROR_NET_TIMEOUT in notification-service.",
+        "First seen: 2026-12-21T06:16:12.576881Z | Last seen: 2026-12-21T08:21:12.576881Z.",
+        "Sample message: \"Network error: OTP SMS gateway timeout\""
+      ],
+      "recommended_actions": [
+        "Verify DNS resolution and load balancer target health.",
+        "Inspect ingress/egress security group rules.",
+        "Review upstream service timeouts and retry backoff settings."
+      ],
+      "related_log_ids": [
+        "BNK1062",
+        "BNK1056",
+        "BNK1061"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    },
+    {
+      "incident_id": "INC-AUTHOR-007",
+      "title": "Authorization / Permission Denied Spike",
+      "service": "authentication-service",
+      "affected_services": [
+        "authentication-service"
+      ],
+      "severity": "WARNING",
+      "error_signature": "AUTHORIZATION_FAILURE_AUTH_403",
+      "error_taxonomy": "AUTHORIZATION_FAILURE",
+      "occurrence_count": 3,
+      "first_occurrence": "2026-12-21T06:31:12.576881Z",
+      "last_occurrence": "2026-12-21T08:18:12.576881Z",
+      "suspected_root_cause": "Rule-based suspected cause: Recent IAM/RBAC policy changes may have revoked required service or user permissions.",
+      "is_confirmed": false,
+      "evidence": [
+        "3 occurrences of signature AUTHORIZATION_FAILURE_AUTH_403 in authentication-service.",
+        "First seen: 2026-12-21T06:31:12.576881Z | Last seen: 2026-12-21T08:18:12.576881Z.",
+        "Sample message: \"Access denied: unauthorized wire-transfer limit override attempt\""
+      ],
+      "recommended_actions": [
+        "Audit recent role and permission policy updates.",
+        "Verify user claims and scope mappings in auth tokens.",
+        "Check least-privilege IAM role bindings."
+      ],
+      "related_log_ids": [
+        "BNK1067",
+        "BNK1009",
+        "BNK1042"
+      ],
+      "status": "OPEN",
+      "created_at": "2026-12-22T06:10:12.219868Z"
+    }
+  ],
+  "alerts": [
+    {
+      "alert_id": "ALT-C5EA67F9",
+      "incident_id": "",
+      "title": "High error volume in database-service",
+      "service": "database-service",
+      "severity": "CRITICAL",
+      "alert_type": "ERROR_VOLUME_SPIKE",
+      "message": "Detected 28 ERROR/CRITICAL logs in 5m (threshold: 20).",
+      "occurrences": 28,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:49:09.258912Z"
+    },
+    {
+      "alert_id": "ALT-6A318C62",
+      "incident_id": "",
+      "title": "Continuous payment processing failures",
+      "service": "payment-service",
+      "severity": "CRITICAL",
+      "alert_type": "CONTINUOUS_PAYMENT_FAILURES",
+      "message": "8 payment failures detected within 5m.",
+      "occurrences": 8,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.733157Z"
+    },
+    {
+      "alert_id": "ALT-128B3F14",
+      "incident_id": "",
+      "title": "Multiple database connection/timeout failures",
+      "service": "database-service",
+      "severity": "CRITICAL",
+      "alert_type": "DATABASE_FAILURE_CLUSTER",
+      "message": "18 database connection/timeout failures detected within 5m.",
+      "occurrences": 18,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.727063Z"
+    },
+    {
+      "alert_id": "ALT-27B90986",
+      "incident_id": "",
+      "title": "Error rate spike in payment-service",
+      "service": "payment-service",
+      "severity": "ERROR",
+      "alert_type": "ERROR_RATE_SPIKE",
+      "message": "Error rate reached 80.0% (threshold: 35.0%).",
+      "occurrences": 8,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.714552Z"
+    },
+    {
+      "alert_id": "ALT-097ED80B",
+      "incident_id": "",
+      "title": "Error rate spike in authentication-service",
+      "service": "authentication-service",
+      "severity": "ERROR",
+      "alert_type": "ERROR_RATE_SPIKE",
+      "message": "Error rate reached 75.0% (threshold: 35.0%).",
+      "occurrences": 9,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.700810Z"
+    },
+    {
+      "alert_id": "ALT-3F1BD99E",
+      "incident_id": "",
+      "title": "Error rate spike in database-service",
+      "service": "database-service",
+      "severity": "ERROR",
+      "alert_type": "ERROR_RATE_SPIKE",
+      "message": "Error rate reached 75.0% (threshold: 35.0%).",
+      "occurrences": 18,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.680784Z"
+    },
+    {
+      "alert_id": "ALT-2E39AE3A",
+      "incident_id": "",
+      "title": "Unusual critical error burst in database-service",
+      "service": "database-service",
+      "severity": "CRITICAL",
+      "alert_type": "CRITICAL_ERROR_BURST",
+      "message": "Detected 6 CRITICAL logs in 5m (threshold: 5).",
+      "occurrences": 6,
+      "time_window": "5 minutes",
+      "notification_status": "SIMULATED",
+      "topic_arn": "arn:aws:sns:us-east-1:000000000000:logsight-alerts-sim",
+      "status": "Triggered",
+      "timestamp": "2026-12-21T09:45:12.680784Z"
+    }
+  ],
+  "reports": [],
+  "subscriptions": []
+}
